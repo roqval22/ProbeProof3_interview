@@ -4,8 +4,8 @@
 #include "../common/types.h"
 #include <stdbool.h>
 
-// Voltage values are in digits (0-4095 for 12-bit ADC)
-#define DIAG_VOLTAGE_FACTOR  1     // Conversion factor from ADC digits
+// Voltage values are in digits (0-4095 for 12bit ADC)
+#define DIAG_VOLTAGE_FACTOR  100   // Conversion factor
 #define DIAG_VOLTAGE_OFFSET  0     // Conversion offset
 
 typedef enum {
